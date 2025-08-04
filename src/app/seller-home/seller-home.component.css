@@ -1,0 +1,21 @@
+table{
+    text-align: left;
+    color: blue;
+    border-collapse: collapse;
+        margin-bottom: 100px;
+}
+img{
+    height: 100px;
+    width: 100px;
+}
+table td , table th{
+    border: 1px solid blue;
+    padding: 10px;
+    min-width: 160pxs;
+}
+.adjust-update-link{
+    margin-left: 10px;
+}
+/* h1{
+    text-align: center;
+} */
